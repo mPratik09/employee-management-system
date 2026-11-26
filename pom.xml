@@ -12,6 +12,7 @@
 	<groupId>employeemanagementsystem</groupId>
 	<artifactId>employee-management-system</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
+	<packaging>war</packaging>
 	<name>employee-management-system</name>
 	<description>Demo project for Spring Boot</description>
 	<url />

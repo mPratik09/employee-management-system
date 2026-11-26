@@ -51,7 +51,7 @@ public class AuthController
 	@GetMapping("/registerUser")
 	public String registerUser()
 	{
-		return "registerUser";
+	    return "registerUser";
 	}
 
 	@GetMapping("/showLogin")
